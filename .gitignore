@@ -1,0 +1,7 @@
+# SQLite 运行时临时文件（WAL 模式下自动产生，关闭连接后清理）
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Parquet 归档写入中转的临时文件
+*.tmp
